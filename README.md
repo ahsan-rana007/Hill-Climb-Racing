@@ -1,5 +1,7 @@
 # Hill Climb Racing
 
+**[▶ Play demo](https://ahsan-rana007.github.io/Hill-Climb-Racing/)**
+
 A 2D physics driving game built in Unity. Drive over rolling hills, balance the car in the air with throttle and brake, and see how far you can get without flipping.
 
 ## Gameplay / Features
