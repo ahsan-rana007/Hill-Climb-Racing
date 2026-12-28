@@ -128,5 +128,5 @@ document.addEventListener('gesturestart',function(e){e.preventDefault()});</scri
       document.body.appendChild(script);
 
     </script>
-  </body>
+  <button data-k="ArrowLeft" data-c="37" style="position:fixed;bottom:4dvh;left:4vw;width:22vw;height:16dvh;font-size:10vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">◀</button><button data-k="ArrowRight" data-c="39" style="position:fixed;bottom:4dvh;right:4vw;width:22vw;height:16dvh;font-size:10vw;border-radius:16px;border:2px solid #fff8;background:#0006;color:#fff;touch-action:none;z-index:99">▶</button><script>document.querySelectorAll('button[data-k]').forEach(function(b){function send(type){var e=new KeyboardEvent(type,{key:b.dataset.k,code:b.dataset.k,bubbles:true});Object.defineProperty(e,'keyCode',{get:function(){return +b.dataset.c}});Object.defineProperty(e,'which',{get:function(){return +b.dataset.c}});document.querySelector('#unity-canvas').dispatchEvent(e);window.dispatchEvent(e);document.dispatchEvent(e);}b.addEventListener('pointerdown',function(e){e.preventDefault();send('keydown')});['pointerup','pointercancel','pointerleave'].forEach(function(t){b.addEventListener(t,function(){send('keyup')})});});</script></body>
 </html>
